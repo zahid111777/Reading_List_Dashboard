@@ -1,0 +1,10 @@
+# Private / sensitive docs
+Reading_List_Dashboard_Copilot_Prompt_Version2.md
+reading-list-dashboard/code_explainer.md
+
+# Environment / secrets
+.env
+.env.*
+*.key
+*.pem
+*.secret

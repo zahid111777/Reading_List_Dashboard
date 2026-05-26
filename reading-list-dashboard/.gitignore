@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+.env.local
+.env.production
+
+# Database
+*.db
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+.next/
+out/
+npm-debug.log*
+
+# Coverage
+htmlcov/
+.coverage
+.pytest_cache/
+
+# Private / sensitive docs
+code_explainer.md
+Reading_List_Dashboard_Copilot_Prompt_Version2.md
+
+# API keys / secrets
+*.key
+*.pem
+*.secret
